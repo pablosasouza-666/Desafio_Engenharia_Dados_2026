@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-11-19T17:25:00.694729+00:00",
+  "gerado_em": "2026-12-02T16:48:20.392685+00:00",
   "status_geral": "alerta",
   "extracao": {
-    "extraido_em": "2026-11-19T17:24:17.313261+00:00",
+    "extraido_em": "2026-12-02T16:46:57.119605+00:00",
     "estacoes_ok": 6,
     "sensores_ok": 29,
     "falhas": []
@@ -110,5 +110,5 @@
       ]
     }
   },
-  "id_execucao": "6f194dbe-5513-482e-bb73-b564edb45e91"
+  "id_execucao": "4eb61843-ee16-4d58-aba3-ceb067297398"
 }
